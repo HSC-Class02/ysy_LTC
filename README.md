@@ -57,3 +57,10 @@ streamlit run app.py
 Streamlit Community Cloud에서 이 저장소를 연결하고 `app.py`를 메인 파일로 지정하면 웹 앱을 배포할 수 있습니다. 생성형 AI 해석 기능을 사용하려면 Streamlit Secrets에 `OPENAI_API_KEY`를 추가해야 합니다. API 키는 저장소에 공개하지 마세요.
 
 **현재 상태:** GitHub에 분석 코드·그래프를 등록했으며, 클라우드 배포 및 실제 웹 앱의 동작 테스트는 아직 진행하지 않았습니다.
+
+## 웹 대시보드 및 포트폴리오
+
+- [CareGap 지역별 인터랙티브 대시보드 (Vercel)](https://siyun-portfolio-rho.vercel.app/caregap.html)
+- [AI·보건의료 포트폴리오 (Vercel)](https://siyun-portfolio-rho.vercel.app/)
+
+> GitHub 데이터와 같은 2025년 자료를 사용한 별도의 정적 대시보드입니다. Streamlit 분석 앱(`app.py`)의 배포와는 별개입니다.
